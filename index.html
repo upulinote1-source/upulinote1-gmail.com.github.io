@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>The Sweet Bliss Cake Factory</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+
+<script>
+    alert("Welcome to The Sweet Bliss Cake Factory!");
+
+    let name = prompt("What is your name?");
+
+    alert("Hello " + name + "! Welcome to the Sweet Bliss Cake Factory! We are so happy to have you here.Enjoy your visit.");
+</script>
+
+	
+<div class="header">
+    <div class="logo-area">
+        <a href="index.html" id="logo">
+            <img src="images/Sweet Bliss Cake Factory Logo.png"
+                 alt="The Sweet Bliss Cake Factory Logo"
+                 height="150" width="300">
+        </a>
+
+        <a class="original-link"
+           href="https://freewebsitetemplates.com/preview/breadfactorytemplate/index.html"
+           target="_blank">
+            View Original Template
+        </a>
+    
+
+			<ul>
+				<li class="selected"><a href="index.html">Home</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="blog.html">Blog</a></li>
+				<li><a href="menu.html">Menu</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</div>
+    </div>
+
+	<div class="content">
+		<div>
+        <h1>Welcome to The Sweet Bliss Cake Factory! </h1>
+        
+    </div>
+		<div>
+			<ul>
+				<li>
+					<a href="menu.html"><img src="images/birthdaycakes1.jpg.webp" alt="" height="550" width="200"></a>
+					<a href="menu.html">Birthday Cakes</a>
+				</li>
+				<li>
+					<a href="menu.html"><img src="images/partycakes.jpg.webp" alt="" height="550" width="200"></a>
+					<a href="menu.html">Party Cakes</a>
+				</li>
+				<li>
+					<a href="menu.html"><img src="images/wedding cakes.avif" alt="" height="550" width="200"></a>
+					<a href="menu.html">Wedding Cakes</a>
+				</li>
+			</ul>
+			<ul>
+				<li>
+					<a href="menu.html"><img src="images/specialevents.jpg" alt="" height="550" width="200"></a>
+					<a href="menu.html">Special Events Cakes</a>
+				</li>
+				<li>
+					<a href="menu.html"><img src="images/ribboncakes..webp" alt="" height="550" width="200"></a>
+					<a href="menu.html">Ribbon Cakes</a>
+				</li>
+				<li>
+					<a href="menu.html"><img src="images/chocolate cakes.jpeg" alt="" height="550" width="200"></a>
+					<a href="menu.html">Chocolate Cakes</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	
+<div class="cake-finder">
+
+<h2> Find Your Perfect Cake!</h2>
+
+<p>Step 1: Choose your occasion</p>
+
+<select id="occasion">
+    <option value="">Select Occasion</option>
+    <option>Birthday</option>
+    <option>Wedding</option>
+    <option>Party</option>
+    <option>Special Event</option>
+</select>
+
+<p>Step 2: Choose your favourite flavour</p>
+
+<select id="flavour">
+    <option value="">Select Flavour</option>
+    <option>Chocolate</option>
+    <option>Vanilla</option>
+    <option>Strawberry</option>
+    <option>Rainbow</option>
+    <option>Oreo</option>
+    <option>Caramel</option>
+</select>
+
+<br><br>
+
+<button onclick="recommendCake()">Find My Cake! </button>
+
+<h3 id="result"></h3>
+</div>
+
+<script>
+
+function recommendCake() {
+
+    let occasion = document.getElementById("occasion").value;
+    let flavour = document.getElementById("flavour").value;
+
+    if (occasion == "" || flavour == "") {
+        alert("Please choose both occasion and flavour!");
+        return;
+    }
+
+    let cake = "";
+
+    if (occasion == "Birthday") {
+        cake = flavour + " Birthday Cake";
+    }
+
+    else if (occasion == "Wedding") {
+        cake = flavour + " Wedding Cake";
+    }
+
+    else if (occasion == "Party") {
+        cake = flavour + " Party Cake";
+    }
+
+    else {
+        cake = flavour + " Special Celebration Cake";
+    }
+
+    document.getElementById("result").innerHTML =
+        " Your Perfect Cake is... <br>" +
+        cake + "! <br>" +
+        "Price: $10.00 <br>" +
+        "Thank you for choosing Sweet Bliss!";
+}
+
+</script>
+
+</div>
+	
+       
+<div class="footer">
+    <div>
+        <div>
+            <a href="menu.html"><img src="images/whats-specisl.jpg" alt="Ribbon Cake Special" height="100" width="300"></a>
+            <h3>Today's Special - Ribbon Cake</h3>
+            <p>Try our delicious Ribbon Cake! With soft, fluffy layers and smooth, creamy frosting, it is a perfect treat for birthdays, parties, and special occasions. Every slice is made to bring a little sweetness to your day.</p>
+            <p class="lastchild">At The Cake Factory, we make every cake with love and care. Visit our menu to explore our delicious cake collection and find the perfect cake for your celebration.</p>
+        </div>
+        
+
+
+      <p class="student-info">
+    Name: Upuli Gunasekara<br>
+    Student ID: 25314015
+     </p>
+</div>
+
+</div>
+
+
+</body>
+
+
+
+</body>
+</html>
